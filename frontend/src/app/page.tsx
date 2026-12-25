@@ -53,7 +53,15 @@ export default function HomePage() {
         method: "POST",
         body: formData,
       });
-      const payload = await res.json();
+      const rawText = await res.text();
+      let payload: PredictionResult & { detail?: string };
+      try {
+        payload = JSON.parse(rawText);
+      } catch {
+        throw new Error(
+          rawText?.trim() || `Server returned HTTP ${res.status} with non-JSON response.`
+        );
+      }
 
       if (!res.ok) {
         throw new Error(payload?.detail || `Server returned HTTP ${res.status}`);
