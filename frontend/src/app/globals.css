@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --surface: #f7f8f5;
+  --surface-card: #ffffff;
+  --ink: #14221b;
+  --ink-muted: #52635a;
+  --accent: #1b5e3f;
+  --accent-soft: #e6f2ec;
+  --border: #dfe5e0;
+}
+
+html,
+body {
+  background-color: var(--surface);
+  color: var(--ink);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+::selection {
+  background-color: #cde8da;
+  color: #0e3824;
+}

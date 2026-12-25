@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Environment & secrets
+.env
+.env.local
+kaggle.json
+
+# ML artifacts / datasets
+ml/outputs/
+backend/plantdisease_model_bundle/
+*.pth
+*.pt
+*.zip
+plantdisease/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
